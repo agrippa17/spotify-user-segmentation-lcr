@@ -60,8 +60,8 @@ Using **Class 1 (Podcast Lovers)** as the reference baseline, exponentiating the
 ---
 
 ## Project Documentation
-* 📄 **[Full Technical Report (PDF)](docs/Complex_Data_Report_La_Milia_Gabriele-ENG.pdf)** — Complete methodology, preprocessing code snippets, diagnostic tables, and statistical derivations.
-* 📊 **[Executive Presentation (PDF)](docs/Presentation_LCR_La_Milia_Gabriele-ENG.pdf)** — Slide deck summarizing the workflow, visual diagnostics, and strategic takeaways.
+* 📄 **[Full Technical Report (PDF)](docs/Complex_Data_Report_La_Milia_Gabriele.pdf)** — Complete methodology, preprocessing code snippets, diagnostic tables, and statistical derivations.
+* 📊 **[Executive Presentation (PDF)](docs/Presentation_LCR_La_Milia_Gabriele.pdf)** — Slide deck summarizing the workflow, visual diagnostics, and strategic takeaways.
 
 ---
 
