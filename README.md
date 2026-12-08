@@ -68,4 +68,4 @@ Using **Class 1 (Podcast Lovers)** as the reference baseline, exponentiating the
 ## How to Run
 1. Download `Spotify_data.xlsx` from [Kaggle](https://www.kaggle.com/datasets/meeraajayakumar/spotify-user-behavior-dataset) and place it inside the `data/` folder.
 2. Install required R packages: `install.packages(c("tidyverse", "readxl", "poLCA", "ggplot2"))`.
-3. Run the scripts sequentially from `R/01_data_cleaning.R` to `R/03_lcr_modeling.R`.
+3. Run the script 
